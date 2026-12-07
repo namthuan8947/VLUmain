@@ -7,7 +7,8 @@ Trang danh sách tối giản giúp chuyển hướng nhanh giữa các công c�
 1. **App Sơ đồ răng**: https://namthuan8947.github.io/dentalChart/
 2. **App Sơ đồ Farrar**: https://namthuan8947.github.io/FarrarDiagram/
 3. **Map đến Khoa RHM VLU**: https://namthuan8947.github.io/navigationVLU/
+4. **Tự động đánh giá khảo sát**: https://auto-survey-bay.vercel.app/
 
 ## Cập nhật danh sách
 
-Chỉnh sửa mảng `TOOLS` ở đầu tệp `app.js` để thêm hoặc thay đổi liên kết.
+Chỉnh sửa trực tiếp danh sách công cụ trong tệp `index.html`.
