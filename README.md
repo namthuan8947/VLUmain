@@ -9,6 +9,7 @@ Trang danh sách tối giản giúp chuyển hướng nhanh giữa các công c�
 3. **Map đến Khoa RHM VLU**: https://namthuan8947.github.io/navigationVLU/
 4. **Tự động đánh giá khảo sát**: https://auto-survey-bay.vercel.app/
 5. **Drive tài liệu**: https://drive.google.com/drive/folders/1TUbDRtvlPFANryegm7MKxoPqFiJJ5v9f?usp=sharing
+6. **Quiz RHM VLU**: https://namthuan8947.github.io/VLURHMquiz/
 
 ## Cập nhật danh sách
 
