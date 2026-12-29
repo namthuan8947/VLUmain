@@ -1,15 +1,20 @@
 # VLUmain — Công cụ Bệnh án Nha khoa (RHM VLU)
 
-Trang danh sách tối giản giúp chuyển hướng nhanh giữa các công cụ hỗ trợ làm bệnh án nha khoa của Khoa Răng Hàm Mặt — Đại học Văn Lang.
+Trang danh sách tối giản giúp chuyển hướng nhanh giữa các công cụ hỗ trợ làm bệnh án nha khoa và học tập của Khoa Răng Hàm Mặt — Đại học Văn Lang.
 
 ## Danh sách công cụ
 
+### Lâm sàng · Bệnh án
 1. **App Sơ đồ răng**: https://namthuan8947.github.io/dentalChart/
 2. **App Sơ đồ Farrar**: https://namthuan8947.github.io/FarrarDiagram/
-3. **Map đến Khoa RHM VLU**: https://namthuan8947.github.io/navigationVLU/
-4. **Tự động đánh giá khảo sát**: https://auto-survey-bay.vercel.app/
-5. **Drive tài liệu**: https://drive.google.com/drive/folders/1TUbDRtvlPFANryegm7MKxoPqFiJJ5v9f?usp=sharing
-6. **Quiz RHM VLU**: https://namthuan8947.github.io/VLURHMquiz/
+
+### Học tập · Ôn thi
+3. **Drive tài liệu**: https://drive.google.com/drive/folders/1TUbDRtvlPFANryegm7MKxoPqFiJJ5v9f?usp=sharing
+4. **Quiz RHM VLU**: https://namthuan8947.github.io/VLURHMquiz/
+
+### Tiện ích VLU
+5. **Map đến Khoa RHM VLU**: https://namthuan8947.github.io/navigationVLU/
+6. **Tự động đánh giá khảo sát**: https://auto-survey-bay.vercel.app/
 
 ## Cập nhật danh sách
 
