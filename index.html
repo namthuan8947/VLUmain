@@ -455,6 +455,38 @@
       color: var(--ink);
     }
 
+    .footer-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .feedback-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.34rem 0.7rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-family: var(--font-body);
+      font-size: 0.76rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease, transform 0.14s ease;
+    }
+
+    .feedback-btn:hover {
+      color: var(--accent);
+      border-color: var(--accent-border);
+      background: var(--accent-soft);
+    }
+
+    .feedback-btn:active {
+      transform: scale(0.96);
+    }
+
     /* Toast */
     .toast {
       position: fixed;
@@ -508,7 +540,7 @@
       }
 
       .shortcut,
-      .footer span {
+      .footer > span {
         display: none;
       }
 
@@ -727,9 +759,22 @@
 
       <footer class="footer">
         <span>Phím 1–5 để mở nhanh</span>
-        <a href="https://github.com/namthuan8947/VLUmain" target="_blank" rel="noopener noreferrer">
-          GitHub
-        </a>
+        <div class="footer-actions">
+          <a
+            class="feedback-btn"
+            href="mailto:teonkrasie@gmail.com?subject=G%C3%B3p%20%C3%BD%20-%20C%C3%B4ng%20c%E1%BB%A5%20RHM%20VLU"
+            title="Gửi góp ý qua email teonkrasie@gmail.com"
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <span>Góp ý</span>
+          </a>
+          <a href="https://github.com/namthuan8947/VLUmain" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+        </div>
       </footer>
     </div>
   </div>
